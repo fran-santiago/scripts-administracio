@@ -1,10 +1,5 @@
 #!/bin/bash
-echo "=== INFORMACIÓ DE LA MÀQUINA - FRAN PROPIETARI ==="
-hostname
+echo "=== INFORMACIÓ DE LA MÀQUINA - FRAN SANTIAGO ==="
 uname -a
-echo "=== ÚS DE DISC DE LA PARTICIÓ ==="
-dh -h /
-echo "=== ÚS DE LA MEMÒRIA RAM ==="
-free -h
-echo "=== PROCESSOS AMB MÉS CONSUM DE RAM ==="
+df -h
 ps aux --sort=-%mem | head -n 6
